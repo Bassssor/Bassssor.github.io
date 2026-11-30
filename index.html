@@ -202,18 +202,6 @@
         gap: 24px;
       }
 
-      .navigation a {
-        position: relative;
-        display: inline-flex;
-        min-height: 44px;
-        align-items: center;
-        color: var(--muted);
-        font-size: 14px;
-        text-decoration: none;
-        transition: color var(--fast) var(--ease);
-      }
-
-      .navigation a::after,
       .hero-link::after {
         position: absolute;
         right: 0;
@@ -227,13 +215,6 @@
         transition: transform var(--base) var(--ease);
       }
 
-      .navigation a:hover,
-      .navigation a:focus-visible {
-        color: var(--blue);
-      }
-
-      .navigation a:hover::after,
-      .navigation a:focus-visible::after,
       .hero-link:hover::after,
       .hero-link:focus-visible::after {
         transform: scaleX(1);
@@ -416,11 +397,7 @@
       }
 
       .github-inner {
-        display: flex;
         width: min(var(--content-width), 100%);
-        align-items: center;
-        justify-content: space-between;
-        gap: 32px;
         margin-inline: auto;
       }
 
@@ -585,12 +562,6 @@
           padding-block: 72px;
         }
 
-        .github-inner {
-          align-items: flex-start;
-          flex-direction: column;
-          gap: 22px;
-        }
-
         .ambient-orb {
           animation: none !important;
         }
@@ -744,9 +715,19 @@
             <span class="identity-role">软件工程专业学生</span>
           </span>
         </a>
-        <nav class="navigation" aria-label="页面导航">
-          <a href="#focus">学习方向</a>
-          <a href="#github" translate="no">GitHub</a>
+        <nav class="navigation" aria-label="外部链接">
+          <a
+            class="github-link"
+            href="https://github.com/Bassssor"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+              <path d="M12 .5C5.73.5.98 5.24.98 11.5c0 4.84 3.14 8.94 7.49 10.4.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.04-3.05.56-3.84-.75-4.1-1.44-.14-.35-.73-1.44-1.25-1.73-.43-.23-1.04-.8-.02-.81.96-.02 1.65.88 1.88 1.25 1.1 1.84 2.85 1.32 3.55 1 .11-.78.42-1.32.76-1.62-2.66-.3-5.45-1.33-5.45-5.92 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.53.12-3.19 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.89.12 3.19.77.84 1.24 1.9 1.24 3.22 0 4.6-2.8 5.62-5.47 5.92.43.37.81 1.1.81 2.22 0 1.6-.02 2.89-.02 3.29 0 .29.2.64.76.53A11.52 11.52 0 0 0 23.02 11.5C23.02 5.24 18.27.5 12 .5Z" />
+            </svg>
+            <span>查看 GitHub 主页</span>
+            <span class="sr-only">（在新标签页打开）</span>
+          </a>
         </nav>
       </div>
     </header>
@@ -805,20 +786,6 @@
           <strong id="github-title">正在积累，持续更新</strong>
           后续会把练习和作品逐步整理到 GitHub
         </p>
-        <a
-          class="github-link"
-          href="https://github.com/Bassssor"
-          target="_blank"
-          rel="noopener noreferrer"
-          data-reveal
-          style="--reveal-delay: 100ms"
-        >
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
-            <path d="M12 .5C5.73.5.98 5.24.98 11.5c0 4.84 3.14 8.94 7.49 10.4.55.1.75-.24.75-.53 0-.26-.01-1.13-.02-2.04-3.05.56-3.84-.75-4.1-1.44-.14-.35-.73-1.44-1.25-1.73-.43-.23-1.04-.8-.02-.81.96-.02 1.65.88 1.88 1.25 1.1 1.84 2.85 1.32 3.55 1 .11-.78.42-1.32.76-1.62-2.66-.3-5.45-1.33-5.45-5.92 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.53.12-3.19 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.89.12 3.19.77.84 1.24 1.9 1.24 3.22 0 4.6-2.8 5.62-5.47 5.92.43.37.81 1.1.81 2.22 0 1.6-.02 2.89-.02 3.29 0 .29.2.64.76.53A11.52 11.52 0 0 0 23.02 11.5C23.02 5.24 18.27.5 12 .5Z" />
-          </svg>
-          <span>查看 GitHub 主页</span>
-          <span class="sr-only">（在新标签页打开）</span>
-        </a>
       </div>
     </section>
 
